@@ -14,9 +14,9 @@ start:                                   # the year your story begins, shown on 
 layout: essay
 ---
 
-This first paragraph should give readers a quick way into your topic. Start with a scene, a question, a surprising fact, or a problem your essay will explain. You do not need to summarize everything here. Help the reader understand why this campus place, person, organization, object, or event deserves attention.
+Coronado Hall is one of UNMs most diverse and social dormitories. It is also one of its oldest and most storied. The hall was first proposed in 1955, after a need for more more men's dorms with the major growth of the university, the project planned to house 300 students without food service. With the project being finished in 1959, Coronado Hall has become an instantly recognizable stable of UNM housing.
 
-Keep the above lead paragraph first. Do not put an image, a heading, or any other component above it.
+
 
 ## Main Story
 
