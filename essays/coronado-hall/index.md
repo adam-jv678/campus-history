@@ -31,8 +31,8 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="1957 Article from THE NEW MEXICAN [Center for Southwest Research](https://econtent.unm.edu/)"
+  image-path="coronado-doubts-article.png"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
