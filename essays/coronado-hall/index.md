@@ -35,13 +35,14 @@ Use specific evidence from the archive. Name dates, people, places, decisions, c
   image-path="coronado-doubts-article.png"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
 
-## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
+## Unanimous Decision
 
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
+When naming the hall it was important to the building committee that the name would be derived from the history, culture and geography of the region. The Student Affairs Division suggested the name Coronado Dormitory. The Building Committee unanimously decided on the name December 18th of 1958 while it was being constructed.
+
+
+
 
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
