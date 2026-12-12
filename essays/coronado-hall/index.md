@@ -18,9 +18,9 @@ Coronado Hall is one of UNMs most diverse and social dormitories. It is also one
 
 
 
-## Main Story
+## Initial Doubts
 
-Use this section to tell the most important part of the history. Keep paragraphs short enough for online reading. A good paragraph usually develops one idea, source, moment, or change over time.
+The brand new dormitory was not met with unanimous praise. Many New Mexicans were hesitant on if the construction would be worth it in the long run. The project was estimated to cost 1,800,000 dollars. With the major growth of the university being the main factors for the construction people feared that the dormitory wouldn’t be enough. UNM had limited funds and with millions being spent on this dorm some thought that there still wouldn't be enough space.
 
 Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
 
