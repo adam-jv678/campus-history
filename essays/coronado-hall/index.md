@@ -56,15 +56,15 @@ coro-ud-picture.jpg" | split: ','
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"Vote Decided on and Reported,
+Student Affiars Division Suggestion,
+Students Sitting Outside Coronado" | split: ','
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+"This letter was sent to President Popejoy reporting on the vote and the offical new name of the mens domritory. Center for Southwest Research.|
+This leter to President Popejoy was confirming the new name while reminding him to let Professor Gafford know of the plans to build the dorm. Center for Southwest Research.|
+This photo shows two students sitting outside the dormitory,enjoying the scenery Center for Southwest Research" | split: '|'
 %}
 
 {% include images/carousel.html
@@ -73,7 +73,7 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
   captions=captions
 %}
 
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
+
 
 ## Evidence
 
