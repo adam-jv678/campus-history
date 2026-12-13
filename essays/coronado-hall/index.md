@@ -86,15 +86,15 @@ Coronado was originally designed and built by Shaefer, Merrill and Assoc. The lo
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="This is a floor plan for the lobby and first floor of Coronado, Center for Southwest Research."
+  image-path="coro-arch-side.jpg"
 %}
 
 Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
-## Why This History Matters
+## How its Changed
 
-End by returning to the present. How should readers see this campus place, person, organization, object, or event differently after reading your essay? Point to continued use, memory, loss, gaps in the archive, or campus change rather than announcing a conclusion.
+Coronado was always meant to be a dorm, however it was meant to be a men’s only dorm. This is very different from today as the dorm is extremely diverse and is advertised as being very social. The location has always looked the same but renovations have always been changing how the dorm is viewed. The dorm used to feature a mural titled “The Spirit of Man” ; it was a 10 by 15 foot tall mural that explored the exploration of man's limitless knowledge. It was eventually removed but the artist Guillermo McDonald would hold lectures and the mural was a major talking point.
 
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
