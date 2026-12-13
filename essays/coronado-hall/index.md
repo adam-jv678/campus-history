@@ -75,9 +75,9 @@ This photo shows two students sitting outside the dormitory,enjoying the scenery
 
 
 
-## Evidence
+## Architecture
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+Coronado was originally designed and built by Shaefer, Merrill and Assoc. The lobby and bathrooms were later renovated by McClain + Yu. The renovations focused on updating the lobby and the bathrooms. McClain + Yu was focused on maintaining historical significance while also allowing students to have access to modern amenities. The bathrooms also were made gender neutral with floor to ceiling doors. This transformed this dorm into both a historical and modern living space for students.
 
 <!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
      is over 1200px tall and swallows the screen, so center it and leave it near 55%.
