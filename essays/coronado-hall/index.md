@@ -50,9 +50,9 @@ When naming the hall it was important to the building committee that the name wo
      the collection name and box number instead of linking. -->
 
 {% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+"coro-blue-ud.jpg,
+coro-black-ud.jpg,
+coro-ud-picture.jpg" | split: ','
 %}
 
 {% assign headers =
