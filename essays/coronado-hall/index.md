@@ -101,9 +101,9 @@ This dormitory has been around for a long time. It is a marker for the expansion
 
 {% include images/figure.html
   class="img-center"
-  width="100%"
+  width="55%"
   caption="Overhead View of Coronado Hall [Center for Southwest Research](https://econtent.unm.edu/)"
-  image-path="coro-final.jpg"
+  image-path="coro-final-fr.jpg"
 %}
 
 {% capture bibliography %}
