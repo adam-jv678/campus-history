@@ -94,8 +94,7 @@ Explain what the document says, what it does not say, and how it fits the story.
 
 ## How its Changed
 
-Coronado was always meant to be a dorm, however it was meant to be a men’s only dorm. This is very different from today as the dorm is extremely diverse and is advertised as being very social. The location has always looked the same but renovations have always been changing how the dorm is viewed. The dorm used to feature a mural titled “The Spirit of Man 
-” ; it was a 10 by 15 foot tall mural that explored the exploration of man's limitless knowledge. It was eventually removed but the artist Guillermo McDonald would hold lectures and the mural was a major talking point.
+Coronado was always meant to be a dorm, however it was meant to be a men’s only dorm. This is very different from today as the dorm is extremely diverse and is advertised as being very social. The location has always looked the same but renovations have always been changing how the dorm is viewed. The dorm used to feature a mural titled “The Spirit of Man ” ; it was a 10 by 15 foot tall mural that explored the exploration of man's limitless knowledge. It was eventually removed but the artist Guillermo McDonald would hold lectures and the mural was a major talking point.
 
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
