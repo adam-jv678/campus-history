@@ -49,8 +49,8 @@ When naming the hall it was important to the building committee that the name wo
      the collection name and box number instead of linking. -->
 
 {% assign images =
-"coro-blue-ud.jpg,
-coro-black-ud.jpg,
+"CORO BLUE UD - Copy.jpg,
+coro-black-ud - Copy.jpg,
 coro-ud-picture.jpg" | split: ','
 %}
 
