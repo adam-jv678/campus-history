@@ -22,7 +22,6 @@ Coronado Hall is one of UNMs most diverse and social dormitories. It is also one
 
 The brand new dormitory was not met with unanimous praise. Many New Mexicans were hesitant on if the construction would be worth it in the long run. The project was estimated to cost 1,800,000 dollars. With the major growth of the university being the main factors for the construction people feared that the dormitory wouldn’t be enough. UNM had limited funds and with millions being spent on this dorm some thought that there still wouldn't be enough space.
 
-Use specific evidence from the archive. Name dates, people, places, decisions, conflicts, renovations, controversies, or missing records when they matter. The goal is not just to list facts. The goal is to explain what those facts reveal about UNM and its history.
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
@@ -90,7 +89,7 @@ Coronado was originally designed and built by Shaefer, Merrill and Assoc. The lo
   image-path="coro-arch-side.jpg"
 %}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+
 
 ## How its Changed
 
