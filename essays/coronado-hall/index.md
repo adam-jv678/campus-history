@@ -107,9 +107,10 @@ This dormitory has been around for a long time. It is a marker for the expansion
 %}
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- UNM Center for Southwest Research, Zimmermann Library 
+- McCLAIN + YU Architecture and Design https://www.mcclain-yu.com/unm-coronado-hall-phase-iii
+- McCLAIN + YU Architecture and Design Coronado Hall Renovation https://www.mcclain-yu.com/feed/2023/8/11/unm-coronado-hall-renovation
+- UNM Housing https://housing.unm.edu/residence-halls/coronado-hall.html
 {% endcapture %}
 
 {% include typography/bibliography.html
