@@ -95,6 +95,13 @@ Coronado was originally designed and built by Shaefer, Merrill and Assoc. The lo
 
 Coronado was always meant to be a dorm, however it was meant to be a men’s only dorm. This is very different from today as the dorm is extremely diverse and is advertised as being very social. The location has always looked the same but renovations have always been changing how the dorm is viewed. The dorm used to feature a mural titled “The Spirit of Man ” ; it was a 10 by 15 foot tall mural that explored the exploration of man's limitless knowledge. It was eventually removed but the artist Guillermo McDonald would hold lectures and the mural was a major talking point.
 
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="1964 atricle discussing the mural loacted in Coronado being the location for a lecture, showing it had impact on the UNM community [Center for Southwest Research](https://econtent.unm.edu/)"
+  image-path="coro-mural-real.jpg"
+%}
+
 ## Coronado Continued 
 
 This dormitory has been around for a long time. It is a marker for the expansion of the university and continues to be a recognizable landmark. Despite its historical prowess it still manages to evolve and be a stepping stone for growth all these years later at UNM.
