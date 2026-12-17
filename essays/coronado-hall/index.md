@@ -96,6 +96,17 @@ Explain what the document says, what it does not say, and how it fits the story.
 
 Coronado was always meant to be a dorm, however it was meant to be a men’s only dorm. This is very different from today as the dorm is extremely diverse and is advertised as being very social. The location has always looked the same but renovations have always been changing how the dorm is viewed. The dorm used to feature a mural titled “The Spirit of Man ” ; it was a 10 by 15 foot tall mural that explored the exploration of man's limitless knowledge. It was eventually removed but the artist Guillermo McDonald would hold lectures and the mural was a major talking point.
 
+## Coronado Continued 
+
+This dormitory has been around for a long time. It is a marker for the expansion of the university and continues to be a recognizable landmark. Despite its historical prowess it still manages to evolve and be a stepping stone for growth all these years later at UNM.
+
+{% include images/figure.html
+  class="img-center"
+  width="100%"
+  caption="Overhead View of Coronado Hall [Center for Southwest Research](https://econtent.unm.edu/)"
+  image-path="coro-final.jpg"
+%}
+
 {% capture bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
 - Replace this with your second source.
